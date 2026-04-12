@@ -4,7 +4,15 @@ import joblib
 import sys
 import os
 
-sys.path.append(os.path.abspath(".."))
+# sys.path.append(os.path.abspath(".."))
+current_dir = os.path.dirname(os.path.abspath(__file__))
+
+# 2. Naik satu tingkat ke folder induk (fraud_shield)
+parent_dir = os.path.dirname(current_dir)
+
+# 3. Daftarkan folder induk ke dalam sistem Python
+if parent_dir not in sys.path:
+    sys.path.append(parent_dir)
 
 from pipeline.preprocess import preprocess_input
 
