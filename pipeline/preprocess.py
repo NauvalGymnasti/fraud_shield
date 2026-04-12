@@ -1,5 +1,6 @@
 import pandas as pd
 
+print("Preprocessing module loaded.")
 def feature_engineering(df):
     df = df.copy()
 
