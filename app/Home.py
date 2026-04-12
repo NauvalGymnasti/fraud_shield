@@ -4,6 +4,14 @@ import joblib
 import sys
 import os
 
+st.set_page_config(
+    page_title="Multipage App",
+    page_icon="👋",
+)
+
+st.title("Main Page")
+st.sidebar.success("Select a page above.")
+
 # sys.path.append(os.path.abspath(".."))
 current_dir = os.path.dirname(os.path.abspath(__file__))
 
