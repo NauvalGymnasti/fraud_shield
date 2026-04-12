@@ -17,8 +17,11 @@ if parent_dir not in sys.path:
 from pipeline.preprocess import preprocess_input
 
 # Load model
-model = joblib.load("../model/model_xgb.pkl")
-features = joblib.load("../model/features.pkl")
+model_path = os.path.join(parent_dir, "model", "model_xgb.pkl")
+features_path = os.path.join(parent_dir, "model", "features.pkl")
+
+model = joblib.load(model_path)
+features = joblib.load(features_path)
 
 st.set_page_config(page_title="FraudShield", layout="wide")
 
